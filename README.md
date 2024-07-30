@@ -17,6 +17,6 @@ Eine einfache Taschenrechner-Anwendung mit Python3 und Tkinter.
 
 ## Verwendung
 1. Code herunterladen oder klonen
-    git clone https://gitlab.com/dein-benutzername/qr-code-generator.git
+    git clone https://gitlab.com/bekir64/qr-code-generator.git
 2. Skript ausführen
     python3 main.py
